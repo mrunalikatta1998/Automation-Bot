@@ -33,7 +33,7 @@ GEMINI_API_KEY=your_api_key_here
 python main_bot.py
 ```
 
-### API Service (Optional Challenge 2)
+### API Service
 ```bash
 # Terminal 1 - Start API
 python bot_api.py
@@ -42,7 +42,7 @@ python bot_api.py
 curl -X POST http://127.0.0.1:5000/run-bot
 ```
 
-### AI Bot (Optional Challenge 1)
+### AI Bot
 ```bash
 python ai_bot_mcp.py
 ```
